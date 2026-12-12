@@ -5,9 +5,9 @@
       "id": "polestar",
       "name": "Polestar",
       "author": "fitzforge",
-      "version": "v0.4.5.1",
+      "version": "v0.4.5.2",
       "description": "Interface customizada Polestar.",
-      "downloadUrl": "https://github.com/Polestar-Guides/polestar/releases/download/v0.4.5.1/Polestar-0.4.5.1.zip",
+      "downloadUrl": "https://github.com/Polestar-Guides/polestar/releases/download/v0.4.5.2/Polestar-0.4.5.2.zip",
       "size": "Unknown"
     },
     {
@@ -41,9 +41,9 @@
       "id": "lore-forever",
       "name": "Lore Forever",
       "author": "mliudev",
-      "version": "v1.33.0",
+      "version": "v1.34.0",
       "description": "Immersive Addon for Lore content",
-      "downloadUrl": "https://github.com/mliudev/LoreForever/releases/download/v1.33.0/LoreForever.zip",
+      "downloadUrl": "https://github.com/mliudev/LoreForever/releases/download/v1.34.0/LoreForever.zip",
       "size": "Unknown"
     }
   ]
